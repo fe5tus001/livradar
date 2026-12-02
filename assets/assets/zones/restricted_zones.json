@@ -1,0 +1,55 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "R-MFUWE TERMINAL", "type": "Restricted" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [31.80, -12.80], [32.30, -12.80], [32.30, -13.30], [31.80, -13.30], [31.80, -12.80]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "R-KASAMA NORTH", "type": "Restricted" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [30.80, -9.80], [31.50, -9.80], [31.50, -10.50], [30.80, -10.50], [30.80, -9.80]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "D-MANSA WEST", "type": "Danger" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [28.50, -11.00], [29.20, -11.00], [29.20, -11.50], [28.50, -11.50], [28.50, -11.00]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "ZAF MUMBWA WEST", "type": "Restricted" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [27.00, -14.50], [27.80, -14.50], [27.80, -15.50], [27.20, -15.80], [26.80, -15.30], [27.00, -14.50]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "LUSAKA PROHIBITED", "type": "Prohibited" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [28.10, -15.10], [28.60, -15.10], [28.60, -15.60], [28.10, -15.60], [28.10, -15.10]
+        ]]
+      }
+    }
+  ]
+}

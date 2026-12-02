@@ -1,0 +1,197 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "LUN-NLA",
+        "name": "Lusaka - Ndola"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.45,
+            -15.33
+          ],
+          [
+            28.66,
+            -12.99
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "LUN-LVI",
+        "name": "Lusaka - Livingstone"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.45,
+            -15.33
+          ],
+          [
+            25.82,
+            -17.82
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "LUN-MFU",
+        "name": "Lusaka - Mfuwe"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.45,
+            -15.33
+          ],
+          [
+            31.93,
+            -13.25
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NLA-MNS",
+        "name": "Ndola - Mansa"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.66,
+            -12.99
+          ],
+          [
+            28.88,
+            -11.2
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "LUN-KAA",
+        "name": "Lusaka - Kasama"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.45,
+            -15.33
+          ],
+          [
+            31.17,
+            -10.21
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "coordinates": [
+          [
+            21.983167573455205,
+            -8.510725525207377
+          ],
+          [
+            27.513952431684856,
+            -11.719304371814857
+          ],
+          [
+            28.40903114062641,
+            -12.583871392457837
+          ],
+          [
+            29.57129752387769,
+            -13.14390462925661
+          ],
+          [
+            33.76614401055366,
+            -13.933576890499282
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "coordinates": [
+          [
+            32.817620975237105,
+            -9.365894637654492
+          ],
+          [
+            28.342227430534223,
+            -15.417156221081527
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "coordinates": [
+          [
+            19.26132352987395,
+            -12.20022796188384
+          ],
+          [
+            26.491284809240426,
+            -15.768255095584564
+          ],
+          [
+            28.36159852941529,
+            -15.388631930929776
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "coordinates": [
+          [
+            24.086595740449212,
+            -11.554245446782943
+          ],
+          [
+            26.75847248355504,
+            -12.599326830348943
+          ],
+          [
+            28.842536343177443,
+            -16.221582685615047
+          ],
+          [
+            29.750974435832944,
+            -20.95568555775249
+          ]
+        ],
+        "type": "LineString"
+      }
+    }
+  ]
+}

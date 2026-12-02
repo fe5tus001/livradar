@@ -1,0 +1,15 @@
+{
+    "type":"FeatureCollection","features":[
+        {"type":"Feature","properties":{"name":"Mwinilunga"},"geometry":{"type":"Point","coordinates":[24.4333,-11.7333]}},
+        {"type":"Feature","properties":{"name":"Kasane"},"geometry":{"coordinates":[25.154250019965616,-17.79776785778651],"type":"Point"},"id":15},
+        {"type":"Feature","properties":{"name":"Katima Mulilo"},"geometry":{"coordinates":[24.28128187699403,-17.499439294233824],"type":"Point"},"id":16},
+        {"type":"Feature","properties":{"name":"Kalomo"},"geometry":{"coordinates":[26.489552548812185,-17.02348716525148],"type":"Point"},"id":17},
+        {"type":"Feature","properties":{"name":"Monze"},"geometry":{"coordinates":[27.47467587729929,-16.27330898852634],"type":"Point"},"id":18},
+        {"type":"Feature","properties":{"name":"Kalomo"},"geometry":{"coordinates":[28.17609501949525,-15.743834887548545],"type":"Point"},"id":19},
+        {"type":"Feature","properties":{"name":"Mumbwa"},"geometry":{"coordinates":[27.06183079076743,-14.985933493937765],"type":"Point"},"id":20},
+        {"type":"Feature","properties":{"name":"Kaoma"},"geometry":{"coordinates":[24.79850277440758,-14.796754330784694],"type":"Point"},"id":21},
+        {"type":"Feature","properties":{"name":"Senanga"},"geometry":{"coordinates":[23.300484213879912,-16.10110771356122],"type":"Point"},"id":22},
+        {"type":"Feature","properties":{"name":"Sioma"},"geometry":{"coordinates":[23.502638403007268,-16.600350464037277],"type":"Point"},"id":23},
+        {"type":"Feature","properties":{"name":"Namwala"},"geometry":{"coordinates":[26.43456487207223,-15.755246744318512],"type":"Point"},"id":24},
+        {"type":"Feature","properties":{"name":"Mbala"},"geometry":{"coordinates":[31.369092022174556,-8.8444828457406],"type":"Point"},"id":17},
+        {"type":"Feature","properties":{"name":"Kawambwa"},"geometry":{"coordinates":[29.06929122051818,-9.786909166583072],"type":"Point"},"id":18}]}

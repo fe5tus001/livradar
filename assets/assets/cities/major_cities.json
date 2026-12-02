@@ -1,0 +1,19 @@
+{
+"type":"FeatureCollection",
+"features":[
+    {"type":"Feature","properties":{"name":"Ndola"},"geometry":{"type":"Point","coordinates":[28.6333,-12.9667]}},
+    {"type":"Feature","properties":{"name":"Kitwe"},"geometry":{"type":"Point","coordinates":[28.2,-12.8167]}},
+    {"type":"Feature","properties":{"name":"Kasama"},"geometry":{"type":"Point","coordinates":[31.1833,-10.2128]}},
+    {"type":"Feature","properties":{"name":"Mansa"},"geometry":{"type":"Point","coordinates":[28.8833,-11.2]},"id":4},
+    {"type":"Feature","properties":{"name":"Choma"},"geometry":{"type":"Point","coordinates":[26.9833,-16.8167]},"id":9},
+    {"type":"Feature","properties":{"name":"Kabwe"},"geometry":{"coordinates":[28.43858734649612,-14.442158420789298],"type":"Point"},"id":25},
+    {"type":"Feature","properties":{"name":"Lusaka"},"geometry":{"type":"Point","coordinates":[28.2833,-15.4167]}},
+    {"type":"Feature","properties":{"name":"Ndola"},"geometry":{"type":"Point","coordinates":[28.6333,-12.9667]}},
+    {"type":"Feature","properties":{"name":"Livingstone"},"geometry":{"type":"Point","coordinates":[25.85,-17.85]}},
+    {"type":"Feature","properties":{"name":"Kasama"},"geometry":{"type":"Point","coordinates":[31.1833,-10.2128]},"id":12},
+    {"type":"Feature","properties":{"name":"Mongu"},"geometry":{"type":"Point","coordinates":[23.1333,-15.2833]}},
+    {"type":"Feature","properties":{"name":"Harare"},"geometry":{"type":"Point","coordinates":[31.05,-17.8167]}},
+    {"type":"Feature","properties":{"name":"Lilongwe"},"geometry":{"type":"Point","coordinates":[33.7833,-13.9667]}},
+    {"type":"Feature","properties":{"name":"Lubumbashi"},"geometry":{"type":"Point","coordinates":[27.4833,-11.6667]}},
+    {"type":"Feature","properties":{"name":"Maun"},"geometry":{"type":"Point","coordinates":[23.4167,-19.9833]}},
+    {"type":"Feature","properties":{"name":"Bulawayo"},"geometry":{"type":"Point","coordinates":[28.5833,-20.15]}}]}
